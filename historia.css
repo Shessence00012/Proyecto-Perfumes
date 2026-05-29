@@ -1,0 +1,306 @@
+/* RESET */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* BODY */
+
+body{
+    background-color: #111111;
+    color: #f5f1e8;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 60px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0,0,0,0.4);
+
+    backdrop-filter: blur(4px);
+
+    border-bottom: 1px solid #c8a45d;
+
+    z-index: 1000;
+}
+
+
+/* LOGO */
+
+.logo{
+    color: #c8a45d;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+
+/* LINKS */
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #f5f1e8;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #c8a45d;
+}
+
+
+/* HERO */
+
+.hero-historia{
+    width: 100%;
+    height: 60vh;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ),
+    url("fondo2.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+
+/* TEXTO HERO */
+
+.hero-content{
+    position: relative;
+    z-index: 10;
+
+    text-align: center;
+}
+
+.subtitulo{
+    color: #c8a45d;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+}
+
+.hero-content h2{
+    font-size: 70px;
+
+    margin-bottom: 20px;
+
+    text-transform: uppercase;
+}
+
+.descripcion{
+    max-width: 650px;
+
+    line-height: 1.8;
+
+    color: #ddd2bc;
+}
+
+
+/* HISTORIA */
+
+.historia{
+    position: relative;
+
+    padding: 100px 60px;
+
+    overflow: hidden;
+}
+
+
+/* TITULO */
+
+.titulo{
+    text-align: center;
+
+    font-size: 40px;
+
+    color: #c8a45d;
+
+    margin-bottom: 20px;
+}
+
+
+/* LINEA */
+
+.linea{
+    width: 120px;
+    height: 2px;
+
+    background-color: #c8a45d;
+
+    margin: auto;
+    margin-bottom: 70px;
+}
+
+
+/* CONTENIDO */
+
+.contenedor-historia{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 60px;
+
+    flex-wrap: wrap;
+}
+
+
+/* TEXTO */
+
+.texto-historia{
+    max-width: 600px;
+}
+
+.texto-historia p{
+    margin-bottom: 30px;
+
+    line-height: 1.9;
+
+    color: #ddd2bc;
+}
+
+
+/* STATS */
+
+.stats{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+/* BOXES */
+
+.stat-box{
+    width: 220px;
+
+    padding: 30px;
+
+    background-color: #1a1a1a;
+
+    border: 1px solid #c8a45d;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    transition: 0.3s;
+
+    box-shadow: 0 0 15px rgba(200,164,93,0.08);
+}
+
+.stat-box:hover{
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 25px rgba(200,164,93,0.15);
+}
+
+.stat-box h3{
+    color: #c8a45d;
+
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+
+/* FRASE */
+
+.frase{
+    padding: 120px 40px;
+
+    text-align: center;
+
+    background-color: #151515;
+}
+
+.frase h2{
+    max-width: 900px;
+
+    margin: auto;
+
+    font-size: 45px;
+
+    color: #f5f1e8;
+
+    line-height: 1.5;
+
+    font-weight: normal;
+}
+
+
+/* PUNTOS DORADOS */
+
+.gold{
+    position: absolute;
+
+    width: 10px;
+    height: 10px;
+
+    background-color: #c8a45d;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px #c8a45d;
+}
+
+.gold1{
+    top: 150px;
+    left: 120px;
+}
+
+.gold2{
+    top: 400px;
+    right: 150px;
+}
+
+.gold3{
+    bottom: 120px;
+    left: 300px;
+}
+
+
+/* FOOTER */
+
+footer{
+    text-align: center;
+
+    padding: 25px;
+
+    border-top: 1px solid #c8a45d;
+
+    background-color: #090909;
+}

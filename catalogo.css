@@ -1,0 +1,387 @@
+/* RESET */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* BODY */
+
+body{
+    background-color: #111111;
+    color: #f5f1e8;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 60px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    background-color: rgba(0,0,0,0.45);
+
+    backdrop-filter: blur(5px);
+
+    border-bottom: 1px solid #c8a45d;
+
+    z-index: 1000;
+}
+
+
+/* LOGO */
+
+.logo{
+    color: #c8a45d;
+
+    font-size: 30px;
+
+    letter-spacing: 2px;
+}
+
+
+/* LINKS */
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a{
+    text-decoration: none;
+
+    color: #f5f1e8;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #c8a45d;
+}
+
+
+/* HERO */
+
+.hero-catalogo{
+    width: 100%;
+    height: 65vh;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ),
+    url("fondo.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* HERO TEXTO */
+
+.hero-content{
+    max-width: 700px;
+}
+
+.subtitulo{
+    color: #c8a45d;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+}
+
+.hero-content h2{
+    font-size: 70px;
+
+    margin-bottom: 20px;
+
+    text-transform: uppercase;
+}
+
+.descripcion{
+    color: #ddd2bc;
+
+    line-height: 1.8;
+}
+
+
+/* CATALOGO */
+
+.catalogo{
+    position: relative;
+
+    padding: 100px 60px;
+
+    overflow: hidden;
+
+    background-color: #151515;
+}
+
+
+/* TITULO */
+
+.titulo{
+    text-align: center;
+
+    font-size: 45px;
+
+    color: #c8a45d;
+
+    margin-bottom: 20px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* LINEA */
+
+.linea{
+    width: 120px;
+    height: 2px;
+
+    background-color: #c8a45d;
+
+    margin: auto;
+    margin-bottom: 80px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* TEXTO GIGANTE */
+
+.bg-word{
+    position: absolute;
+
+    font-size: 180px;
+
+    color: rgba(255,255,255,0.02);
+
+    top: 120px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    letter-spacing: 12px;
+
+    z-index: 0;
+}
+
+
+/* CONTENEDOR */
+
+.contenedor-cards{
+    display: flex;
+    justify-content: center;
+
+    gap: 40px;
+
+    flex-wrap: wrap;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+/* CARD */
+
+.card{
+    width: 300px;
+
+    background-color: #1b1b1b;
+
+    border: 1px solid rgba(200,164,93,0.4);
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    transition: 0.4s;
+
+    box-shadow: 0 0 20px rgba(200,164,93,0.08);
+
+    position: relative;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+
+    box-shadow: 0 0 35px rgba(200,164,93,0.2);
+}
+
+
+/* IMAGEN */
+
+.card-image{
+    overflow: hidden;
+}
+
+.card-image img{
+    width: 100%;
+    height: 340px;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.card:hover img{
+    transform: scale(1.05);
+}
+
+
+/* INFO */
+
+.card-info{
+    padding: 25px;
+}
+
+
+/* CATEGORIA */
+
+.categoria{
+    color: #c8a45d;
+
+    letter-spacing: 3px;
+
+    font-size: 13px;
+
+    margin-bottom: 12px;
+}
+
+
+/* TITULO PERFUME */
+
+.card-info h3{
+    font-size: 28px;
+
+    margin-bottom: 15px;
+}
+
+
+/* TEXTO */
+
+.texto{
+    color: #d8d0c0;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+
+/* PRECIO */
+
+.precio{
+    display: block;
+
+    color: #c8a45d;
+
+    font-size: 22px;
+
+    margin-bottom: 20px;
+}
+
+
+/* BOTON */
+
+button{
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    background-color: #c8a45d;
+
+    color: #111111;
+
+    font-weight: bold;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #f5f1e8;
+}
+
+
+/* PUNTOS DORADOS */
+
+.gold{
+    position: absolute;
+
+    width: 10px;
+    height: 10px;
+
+    background-color: #c8a45d;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 12px #c8a45d;
+}
+
+.gold1{
+    top: 150px;
+    left: 100px;
+}
+
+.gold2{
+    top: 300px;
+    right: 150px;
+}
+
+.gold3{
+    bottom: 150px;
+    left: 250px;
+}
+
+.gold4{
+    bottom: 100px;
+    right: 280px;
+}
+
+.gold5{
+    top: 50%;
+    left: 50px;
+}
+
+
+/* FOOTER */
+
+footer{
+    text-align: center;
+
+    padding: 25px;
+
+    border-top: 1px solid #c8a45d;
+
+    background-color: #090909;
+}
